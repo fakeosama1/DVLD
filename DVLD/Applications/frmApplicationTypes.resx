@@ -1,0 +1,314 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="cmsApplicationsTypes.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnClose.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAL
+        DAAACwwBP0AiyAAAAYxJREFUSEvdlFsuREEQhr8QXlzeCFvAHrABQcQWhGCwCBHLcF2PS9wtQnjgBfmT
+        qpNKnduYeJov6UxP/VXdfaqrGvqdYWAduAAegA8bmp+bJp+eWAVegZ+W8QKs5OAmBoDjsMAVsAvMACM2
+        ZoEOcB38jiy2FV/8E9hoCZK2ab6+SSNKiy8+n8UGFsImy1l0dFmec53c0Qknw39HNmnOlsU+A0PBXqCK
+        8Jx7WjzoJm2iuWzS5CMGg20t+BZcmrgTbBPhIu+B6QrbVPDfM/tZsBU8mqhqicTT6jfOc+pUXdLUJyXe
+        TRzNQjp11cmdMdO1Vom/bqB0ZcZNf8uC+I8UzTWlSG+LRHWoU3Wh2Ra/5MDsJ8FW4GWq4F7L9NZslWWq
+        RtPDJYfYQN022rbFPtU1mtCrKCe1vdq/WxaBL+AbWMpiRg+Wb6LP16fXIU0n1+KKOcwOVSj/vonnXx2q
+        JlIJa6ha9kPOdXIt3vTyltCrqIfLN6obynlrWurQZaki9LaoJNWMGnfAqWm1F9of/AJxLJjZwWhUvgAA
+        AABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="pictureBox1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        AAAASUVORK5CYII=
+</value>
+  </data>
+</root>
